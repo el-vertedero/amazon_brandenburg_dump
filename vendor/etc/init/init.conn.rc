@@ -1,0 +1,12 @@
+on boot
+    # for mtk bluetooth
+    insmod /vendor/lib/modules/firmware_class.ko path="/vendor/firmware/"
+    insmod /vendor/lib/modules/uhid.ko
+    insmod /vendor/lib/modules/btmtk_usb.ko
+
+on property:vendor.mtk.wifi.driver=mt7668
+# mediatek 7668 wifi driver
+    insmod /vendor/lib/modules/firmware_class.ko path="/vendor/firmware/"
+    insmod /vendor/lib/modules/cfg80211.ko
+    insmod /vendor/lib/modules/wlan_mt76x8_usb_prealloc.ko
+    insmod /vendor/lib/modules/wlan_mt76x8_usb.ko
