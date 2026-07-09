@@ -1,0 +1,8 @@
+on post-fs-data
+    wait_for_prop ro.product.model.ready yes
+    setprop ro.product.model ${ro.product.model_trigger}
+    setprop ro.product.vendor.model ${ro.product.model_trigger}
+    setprop ro.vendor.product.model ${ro.product.model_trigger}
+
+on property:odm.locale=*
+    setprop persist.sys.locale ${odm.locale}

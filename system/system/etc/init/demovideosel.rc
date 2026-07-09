@@ -1,0 +1,8 @@
+on post-fs-data
+    mkdir /data/StoreModeContent 0775 media_rw media_rw
+
+# enable this block when multiple shop_demo.mp4 files are used.
+#on boot
+#    exec u:r:vold:s0 -- /system/bin/mv /data/StoreModeContent/reserved/shop_demo_${ro.vendor.product.demo_video_no}.mp4 /data/StoreModeContent/shop_demo.mp4
+#    wait /data/StoreModeContent/shop_demo.mp4 1
+#    exec u:r:vold:s0 -- /system/bin/rm -rf /data/StoreModeContent/reserved

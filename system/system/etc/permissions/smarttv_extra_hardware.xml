@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ * Copyright (c) 2018 Amazon.com, Inc. or its affiliates. All Rights Reserved.
+ * PROPRIETARY/CONFIDENTIAL
+ -->
+
+<permissions>
+
+    <!-- Hardware component features specific to Sophia hardware.
+         Devices with optional hardware must also include extra hardware files.
+    -->
+
+    <!-- Feature to specify TVs have IR extender support-->
+    <feature name="amazon.hardware.ir.extender.support" />
+
+</permissions>

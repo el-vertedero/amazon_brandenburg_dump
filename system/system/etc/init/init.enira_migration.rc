@@ -1,0 +1,17 @@
+#
+# Copyright (c) 2022 Amazon.com, Inc. or its affiliates.  All rights reserved.
+# PROPRIETARY/CONFIDENTIAL.  USE IS SUBJECT TO LICENSE TERMS.
+#
+
+on property:sys.boot_completed=1
+    chmod 770 /data/airplay/.HomeKitStore
+    chmod 770 /data/airplay/AirPlayController
+    chmod 770 /data/airplay/Keychains
+    chmod 770 /data/airplay/airplaySDKPersisted
+    start enira_migration
+
+service enira_migration /system/bin/enira_migration.sh
+    user media
+    group media vendor_amazon_gid
+    disabled
+    oneshot
