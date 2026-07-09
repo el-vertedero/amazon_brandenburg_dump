@@ -1,0 +1,14 @@
+# brandenburg-user 9 PS7614.3233N 0025938403584 amz-p,release-keys
+- manufacturer: amazon
+- platform: m7632
+- codename: brandenburg
+- flavor: brandenburg-user
+- release: 9
+- id: PS7614.3233N
+- incremental: 0025938403716
+- tags: amz-p,release-keys
+- fingerprint: Amazon/brandenburg/brandenburg:9/PS7614.3233N/0025938403584:user/amz-p,release-keys
+- is_ab: false
+- brand: Amazon
+- branch: brandenburg-user-9-PS7614.3233N-0025938403584-amz-p,release-keys
+- repo: amazon_brandenburg_dump
